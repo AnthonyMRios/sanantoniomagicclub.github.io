@@ -11,7 +11,7 @@ featured_image: /images/gallery/competition-umbrella.jpg
 <div class="club-photos">
 <figure>
 <img src="/images/gallery/competition-umbrella.jpg" width="1300" height="867" alt="Performer in black fringe holding a yellow umbrella on stage">
-<figcaption>Mia Sonne performs under a bright yellow umbrella at the 2026 competition.</figcaption>
+<figcaption>A competitor performs under a bright yellow umbrella at the 2026 competition.</figcaption>
 </figure>
 <figure>
 <img src="/images/gallery/competition-maroon.jpg" width="1300" height="867" alt="Performer in a maroon jacket pointing upward">
@@ -26,8 +26,8 @@ featured_image: /images/gallery/competition-umbrella.jpg
 <figcaption>Is this your card? The answer is right there in his hand.</figcaption>
 </figure>
 <figure>
-<img src="/images/gallery/competition-suit.jpg" width="1300" height="867" alt="Anthony in a black suit with a white ball on his nose">
-<figcaption>Anthony, our 2026 competition winner, in a comic moment on stage.</figcaption>
+<img src="/images/gallery/competition-suit.jpg" width="1300" height="867" alt="Performer in a black suit with a white ball on his nose">
+<figcaption>Our 2026 competition winner in a comic moment on stage.</figcaption>
 </figure>
 <figure>
 <img src="/images/gallery/competition-2024.jpg" width="1300" height="867" alt="Audience watching a performer projected on a large screen">
@@ -67,11 +67,11 @@ featured_image: /images/gallery/competition-umbrella.jpg
 <div class="club-photos">
 <figure>
 <img src="/images/gallery/shryock-show.jpg" width="1300" height="975" alt="Magician on a purple-lit stage with a length of rope">
-<figcaption>John Shryock performs a rope routine for a San Antonio crowd.</figcaption>
+<figcaption>A visiting pro performs a rope routine for a San Antonio crowd.</figcaption>
 </figure>
 <figure>
 <img src="/images/gallery/shryock-lecture.jpg" width="1300" height="975" alt="Magician holding a fan of cards behind a round table">
-<figcaption>John Shryock shares his card work at a lecture.</figcaption>
+<figcaption>A visiting magician shares his card work at a lecture.</figcaption>
 </figure>
 <figure>
 <img src="/images/gallery/openhouse-stage.jpg" width="975" height="731" alt="Performer in a suit beside a vintage radio">
