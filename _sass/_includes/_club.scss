@@ -597,7 +597,24 @@ body:after {
 	}
 }
 
-// The glow is a soft round halo behind the photo, centered on it
+// Golden rays fan out from behind the photo and fade with distance
+@mixin club-rays($strength, $reach) {
+	background: repeating-conic-gradient(
+		from -4deg at 50% 50%,
+		rgba(242, 193, 78, 0) 0deg,
+		rgba(242, 193, 78, $strength) 2deg,
+		rgba(242, 193, 78, $strength) 6deg,
+		rgba(242, 193, 78, 0) 8deg,
+		rgba(242, 193, 78, 0) 13deg,
+		rgba(242, 193, 78, $strength * 0.55) 14.5deg,
+		rgba(242, 193, 78, $strength * 0.55) 16deg,
+		rgba(242, 193, 78, 0) 17.5deg,
+		rgba(242, 193, 78, 0) 22.5deg
+	);
+	-webkit-mask-image: radial-gradient(circle $reach at center, #000 45%, transparent 100%);
+	mask-image: radial-gradient(circle $reach at center, #000 45%, transparent 100%);
+}
+
 .club-name__row,
 .single .club-portrait {
 	position: relative;
@@ -618,17 +635,17 @@ body:after {
 
 .club-name__row:before {
 	top: 131px;
-	background: radial-gradient(circle 172px at center, rgba(242, 193, 78, 0.42) 0%, rgba(242, 193, 78, 0.3) 45%, rgba(242, 193, 78, 0.1) 75%, rgba(242, 193, 78, 0) 100%);
+	@include club-rays(0.6, 210px);
 
 	@include mq(tabletp) {
 		top: 170px;
-		background: radial-gradient(circle 216px at center, rgba(242, 193, 78, 0.42) 0%, rgba(242, 193, 78, 0.3) 45%, rgba(242, 193, 78, 0.1) 75%, rgba(242, 193, 78, 0) 100%);
+		@include club-rays(0.6, 265px);
 	}
 }
 
 .single .club-portrait:before {
 	top: 220px;
-	background: radial-gradient(circle 240px at center, rgba(242, 193, 78, 0.6) 0%, rgba(242, 193, 78, 0.42) 50%, rgba(242, 193, 78, 0.14) 78%, rgba(242, 193, 78, 0) 100%);
+	@include club-rays(0.85, 290px);
 }
 
 .single .club-portrait {
