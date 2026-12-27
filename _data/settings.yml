@@ -3,8 +3,8 @@ basic_settings:
   favicon_image: /images/favicon.png
 
 header_settings:
-  logo_image: 
-  logo_width: 200
+  logo_image: /images/logo.png
+  logo_width: 290
 
 menu_settings:
   menu_items:
@@ -12,13 +12,17 @@ menu_settings:
       url: '/'
     - title: 'About'
       url: '/about'
+    - title: 'FAQ'
+      url: '/faq'
+    - title: 'Our Namesake'
+      url: '/brother-john-hamman'
     - title: 'Gallery'
       url: '/gallery'
     - title: 'Contact'
       url: '/contact'
 
 footer_settings:
-  footer_tagline: SAM 52 Brother John Hamman Magic Club
+  footer_tagline: Society of American Magicians Assembly 52, the Brother John Hamman Magic Club
 
 grid_settings:
   overlay_opacity: 0.8
@@ -32,7 +36,7 @@ contact_settings:
   send_button_text: 'Send Message'
 
 social_settings:
-  facebook_url: 'https://www.facebook.com/groups/206403983154331'
+  facebook_url: 'https://www.facebook.com/groups/SAMagician'
   twitter_url: ''
   instagram_url: 'https://www.instagram.com/magicsanantonio'
   snapchat_url: ''
@@ -63,20 +67,20 @@ color_settings:
   background_color: '#ffffff'
   background_alt_color: '#f4f5f6'
   text_dark_color: '#2A2F36'
-  text_medium_color: '#6C7A89'
-  text_light_color: '#ABB7B7'
-  accent_color: '#4ecdc4'
+  text_medium_color: '#4d5661'
+  text_light_color: '#7d8791'
+  accent_color: '#c4242b'
   border_color: '#dddddd'
-  overlay_background_color: '#4ecdc4'
+  overlay_background_color: '#16181d'
   overlay_text_color: '#ffffff'
-  overlay_accent_color: '#2A2F36'
+  overlay_accent_color: '#f2c14e'
   error_color: '#D64541'
 
 font_settings:
-  font_embed: '<link href="https://fonts.googleapis.com/css?family=Poppins:300,500" rel="stylesheet">'
+  font_embed: '<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600" rel="stylesheet">'
   title_font: '"Poppins", sans-serif'
   body_font: '"Poppins", sans-serif'
-  regular_weight: 300
+  regular_weight: 400
   bold_weight: 500
   site_title:
     small_size: 22
@@ -148,7 +152,7 @@ font_settings:
     small_size: 15
     medium_size: 17
     large_size: 19
-    weight: 300
+    weight: 400
     letter_spacing: 0
     line_height: 1.6
   blockquote:
