@@ -12,9 +12,9 @@ featured_image: /images/hero.jpg
 <p><strong>Where:</strong> Kinected Coworking, The Elephant Room, <a href="https://www.google.com/maps/search/?api=1&amp;query=Kinected+Coworking+10401+I-10+San+Antonio+TX+78230">10401 I-10, San Antonio, TX 78230</a></p>
 </div>
 
-The building may be locked in the evening, so please [contact us](/contact) before your first visit and someone will let you in.
+Getting in takes a secret door code, which we send out by email before each meeting. If this is your first visit, [email us](/contact) ahead of time and we'll make sure you have it.
 
-Meeting dates sometimes move for holidays and special events. Check [Facebook](https://www.facebook.com/groups/SAMagician) or [Instagram](https://www.instagram.com/magicsanantonio) for the latest before you head over.
+Email is also the best way to keep up with the club. Meeting dates sometimes move for holidays and special events, and our email list hears about it first. [Ask to be added](/contact).
 
 ## Visiting as a guest
 
