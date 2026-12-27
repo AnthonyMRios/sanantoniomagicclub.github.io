@@ -611,8 +611,8 @@ body:after {
 		rgba(242, 193, 78, 0) 17.5deg,
 		rgba(242, 193, 78, 0) 22.5deg
 	);
-	-webkit-mask-image: radial-gradient(circle $reach at center, #000 45%, transparent 100%);
-	mask-image: radial-gradient(circle $reach at center, #000 45%, transparent 100%);
+	-webkit-mask-image: radial-gradient(circle $reach at center, #000 42%, rgba(0, 0, 0, 0.62) 55%, rgba(0, 0, 0, 0.33) 68%, rgba(0, 0, 0, 0.13) 82%, transparent 100%);
+	mask-image: radial-gradient(circle $reach at center, #000 42%, rgba(0, 0, 0, 0.62) 55%, rgba(0, 0, 0, 0.33) 68%, rgba(0, 0, 0, 0.13) 82%, transparent 100%);
 }
 
 .club-name__row,
