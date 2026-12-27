@@ -1,34 +1,40 @@
 ---
 title: About
 subtitle: 
-description: SAM 52 Brother John Hamman Club
-featured_image: /images/demo/members.jpeg
+description: Meeting time, location, and how to join SAM Assembly 52, the Brother John Hamman Magic Club in San Antonio.
+featured_image: /images/hero.jpg
 ---
 
-## Membership
+## Meetings
 
-Being a member of the SAM 52 Brother John Hamman magic club is an exciting and rewarding experience for anyone with a passion for the art of magic. As a member, you become part of a vibrant community of like-minded individuals who share your enthusiasm for the mystifying world of illusion.
+<div class="club-box">
+<p><strong>When:</strong> First Thursday of every month at 7:00 PM</p>
+<p><strong>Where:</strong> Kinected Coworking, The Elephant Room, <a href="https://www.google.com/maps/search/?api=1&amp;query=Kinected+Coworking+10401+I-10+San+Antonio+TX+78230">10401 I-10, San Antonio, TX 78230</a></p>
+</div>
 
-*You can attend 2 free meetings* without any questions or obligations before joining the club to see if our local magic community is a fit for you. To become a member you first need to join the [Society of American Magicians](https://www.magicsam.com/), then you will pay the local chapter/club dues, which is $30 dollars per year. 
+The building may be locked in the evening, so please [contact us](/contact) before your first visit and someone will let you in.
 
-## Meeting
+Meeting dates sometimes move for holidays and special events. Check [Facebook](https://www.facebook.com/groups/SAMagician) or [Instagram](https://www.instagram.com/magicsanantonio) for the latest before you head over.
 
-Join us on the first Thursday of every month at 7pm at the [Magicians Agency](https://www.magiciansagency.com/) in downtown San Antonio, [217 Alamo Plaza, San Antonio, TX 78205](https://goo.gl/maps/h2KGEpTYFLMFnUFPA). The Magicians Agency is a wonderful venue for our monthly meeting with a full stage that you can perform on during the meeting!
+## Visiting as a guest
 
-We recommend two parking locations near the agency.
+Not a member yet? Come sit in on two meetings. You'll meet the group, see some magic, and find out whether we're a good fit for each other. There's nothing to sign and no pressure to perform. Guests and members must be 18 or older.
 
-1. River center mall parking. The parking garage can be found at [328 E Crockett St, San Antonio, TX 78205](https://goo.gl/maps/of5HQf5MdixcB2a56).
-2. The Houston/Nolan pakring lot, which is only $3.00 and is only an 8 to 10 minute walk from the Magicians Agency. The lot can be found at [Houston/Nolan Lot, E Houston St, San Antonio, TX 78202](https://goo.gl/maps/KpVWEou3R37zwesk7).
+## How to join
 
-Please note we are not affiliated with either of these parking lots.
+1. **Join the national organization.** Sign up with the [Society of American Magicians](https://www.magicsam.com/) at magicsam.com. Our club is Assembly 52, its San Antonio chapter.
+2. **Audition at a meeting.** Every new member performs a little magic for the group. Everyone in the room has had a first time in front of other magicians, and we want to see you do well.
+3. **Get voted in.** Members vote to welcome you into the club.
+4. **Pay your local dues.** Local dues are separate from your national membership and make you a full member of Assembly 52. Ask us about them at a meeting.
 
-## Where to find out about upcoming events?
+After that, monthly meetings are part of your membership, along with a room full of people who will help you get better.
 
-Please follow us on [Facebook](https://www.facebook.com/groups/SAMagician) and [Instagram](https://www.instagram.com/magicsanantonio) to see the latest upcoming lectures and events.
+Have questions? Our [FAQ](/faq) covers the common ones, or [get in touch](/contact) and we'll walk you through it.
 
-## General Information
+## About the club
 
-The SAM 52 Brother John Hamman magic club is a hub for magicians, both amateur and professional, throughout the San Antonio area. Our club provides a warm and inclusive environment where magicians of all skill levels can gather, exchange ideas, learn from one another, and share their passion for the art form.
+The SAM 52 Brother John Hamman Magic Club is a hub for magicians, both amateur and professional, throughout the San Antonio area. We're a warm and welcoming place to gather, exchange ideas, learn from one another, and share a passion for the art.
 
-Whether you are a seasoned performer, an aspiring magician, or simply someone who appreciates the art, the San Antonio of American Magicians club has something for you. Our regular meetings feature engaging lectures, interactive workshops, and performances by accomplished magicians. We encourage active participation, providing a platform for members to showcase their talents, receive constructive feedback, and grow in their craft.
+Our meetings feature member performances, workshops, and lectures by accomplished magicians. You're encouraged to take part: show us what you're working on, get constructive feedback, and grow in your craft.
 
+We're named for Brother John Hamman, a San Antonio teacher and one of the great card magicians of the 20th century. [Read his story](/brother-john-hamman).
