@@ -2,6 +2,7 @@
 layout: default
 ---
 
+{% unless page.hide_title %}
 <section class="intro intro--{{ page.title | slugify }}">
 
 	<div class="wrap">
@@ -12,8 +13,9 @@ layout: default
 	</div>
 
 </section>
+{% endunless %}
 
-<section class="single">
+<section class="single{% if page.hide_title %} single--no-title{% endif %}">
 
 	{{ page.content }}
 
