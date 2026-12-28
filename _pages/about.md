@@ -1,9 +1,45 @@
 ---
 title: About
 subtitle: 
+hide_title: true
 description: Meeting time, location, and how to join SAM Assembly 52, the Brother John Hamman Magic Club in San Antonio.
 featured_image: /images/hero.jpg
 ---
+
+<div class="club-interest" id="join">
+<div class="club-wrap">
+<div>
+<h1>Interested in joining?</h1>
+<p>Fill out the form and we'll be in touch about visiting a meeting. Working pros, weekend hobbyists, and beginners all have a seat here.</p>
+<p>Members and guests must be 18 or older.</p>
+</div>
+<form class="club-form" action="https://formsubmit.co/thewizardponcho@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="SAM Form: Interested in joining">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://sanantoniomagicclub.com/thank-you">
+<input type="text" name="_honey" class="club-form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="club-form__field">
+<label for="join-name">Name</label>
+<input type="text" id="join-name" name="name" autocomplete="name" required>
+</div>
+<div class="club-form__field">
+<label for="join-email">Email</label>
+<input type="email" id="join-email" name="email" autocomplete="email" required>
+</div>
+<div class="club-form__field">
+<label for="join-phone">Phone (optional)</label>
+<input type="tel" id="join-phone" name="phone" autocomplete="tel">
+</div>
+<div class="club-form__field club-form__field--wide">
+<label for="join-message">Tell us about your interest in magic (optional)</label>
+<textarea id="join-message" name="message" rows="2"></textarea>
+</div>
+<button type="submit" class="club-btn">Send</button>
+</form>
+</div>
+</div>
+
+<h2 class="club-title">About us</h2>
 
 ## Meetings
 
