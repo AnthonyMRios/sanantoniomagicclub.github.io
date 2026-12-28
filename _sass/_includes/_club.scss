@@ -660,3 +660,172 @@ body:after {
 		text-align: center;
 	}
 }
+
+
+// The main join button in the banner
+
+.club-hero__text .club-btn--gold {
+	padding: 20px 38px;
+	background: $club-gold;
+	color: $club-ink;
+	font-size: 18px;
+	font-weight: 600;
+	box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45);
+
+	&:hover {
+		background: #ffd873;
+		color: $club-ink;
+	}
+
+	@include mq(tabletp) {
+		margin-top: 30px;
+		padding: 22px 46px;
+		font-size: 20px;
+	}
+}
+
+
+// Interest form at the top of the About page
+
+.single .club-interest {
+	margin: 0 auto 50px;
+	padding: 0 20px;
+
+	.club-wrap {
+		max-width: none;
+		padding: 0;
+	}
+
+	h1 {
+		max-width: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	p {
+		max-width: none;
+		margin: 14px 0 0;
+		padding: 0;
+	}
+
+	.club-form {
+		margin-top: 24px;
+	}
+
+	@include mq(tabletp) {
+		padding: 0;
+		max-width: 60%;
+	}
+
+	@include mq(tabletl) {
+		max-width: 55%;
+	}
+
+	@include mq(laptop) {
+		max-width: 50%;
+	}
+
+	@include mq(desktop) {
+		max-width: 45%;
+	}
+}
+
+.club-form {
+	padding: 26px 22px 28px;
+	border-radius: 4px;
+	background: $background-alt-color;
+
+	@include mq(tabletp) {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-gap: 0 20px;
+		padding: 28px 30px 30px;
+
+		.club-form__field--wide {
+			grid-column: 1 / -1;
+		}
+
+		.club-form__field:nth-of-type(3) {
+			grid-column: 1 / -1;
+		}
+
+		.club-btn {
+			justify-self: start;
+		}
+	}
+
+	label {
+		display: block;
+		margin-bottom: 6px;
+		color: $text-dark-color;
+		font-size: 15px;
+		font-weight: 500;
+		line-height: 1.4;
+	}
+
+	input,
+	textarea {
+		display: block;
+		box-sizing: border-box;
+		width: 100%;
+		margin: 0 0 18px;
+		padding: 11px 13px;
+		border: 1px solid #858b94;
+		border-radius: 4px;
+		background: #fff;
+		color: $text-dark-color;
+		font-family: $body-font;
+		font-size: 16px;
+		line-height: 1.5;
+
+		&:focus {
+			border-color: $club-red;
+			outline: 2px solid $club-red;
+			outline-offset: 0;
+		}
+	}
+
+	textarea {
+		resize: vertical;
+	}
+
+	.club-btn {
+		border: 0;
+		font-family: $body-font;
+		cursor: pointer;
+
+		&:focus-visible {
+			outline: 2px solid $club-ink;
+			outline-offset: 3px;
+		}
+	}
+
+	// Hidden from people; only spam bots fill it in
+	.club-form__trap {
+		display: none;
+	}
+}
+
+
+// About page: the form comes first, then "About us" as the page's main heading
+
+.single--no-title {
+	padding-top: 0;
+
+	@include mq(tabletp) {
+		padding-top: 10px;
+	}
+}
+
+.single h2.club-title {
+	font-size: 32px;
+	line-height: 1.25;
+
+	@include mq(tabletp) {
+		font-size: 42px;
+	}
+
+	+ h2 {
+		margin-top: 22px;
+	}
+}
